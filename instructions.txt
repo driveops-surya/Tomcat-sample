@@ -1,0 +1,8 @@
+apt update -y
+apt install openjdk-17-jre-headless -y
+apt install maven -y
+
+
+mvn package
+cd target
+cp hello-world.war /opt/apache-tomcat-9.0.65/webapps/
